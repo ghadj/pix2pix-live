@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 type: software
-title: "pix2pix live"
+title: "Pix2Pix Live"
 abstract: "An implementation of the Pix2Pix conditional GAN for image-to-image translation in TensorFlow, with a live webcam demo using edge-map or blurred input."
 authors:
   - family-names: Hadjiantonis

@@ -1,6 +1,8 @@
-# pix2pix live
+# Pix2Pix Live
 
 An implementation of the Pix2Pix conditional GAN for image-to-image translation in TensorFlow, with a live webcam demo that turns edge maps or blurred frames into generated images.
+
+**Internship research** · 2021 · Python · TensorFlow · Apache-2.0
 
 ![HED edge map, ground truth and generated image of a snowboarder on a ridge](./Figures/1.png)
 
@@ -120,7 +122,7 @@ If you use this code, please cite it as below. GitHub's **Cite this repository**
 ```bibtex
 @software{hadjiantonis_pix2pix_live_2021,
   author = {Hadjiantonis, Georgios},
-  title  = {pix2pix live},
+  title  = {Pix2Pix Live},
   year   = {2021},
   url    = {https://github.com/ghadj/pix2pix-live}
 }
