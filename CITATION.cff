@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Pix2Pix Live"
+abstract: "An implementation of the Pix2Pix conditional GAN for image-to-image translation in TensorFlow, with a live webcam demo using edge-map or blurred input."
+authors:
+  - family-names: Hadjiantonis
+    given-names: Georgios
+repository-code: "https://github.com/ghadj/pix2pix-live"
+license: Apache-2.0
+date-released: 2021-08-02
+keywords:
+  - pix2pix
+  - generative adversarial network
+  - image-to-image translation
+  - TensorFlow
+  - machine learning and art

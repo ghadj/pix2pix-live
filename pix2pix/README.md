@@ -1,1 +1,1 @@
-## Implementation of pi2pix
+## Implementation of pix2pix
