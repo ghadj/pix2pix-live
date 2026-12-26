@@ -111,7 +111,7 @@ Figures/             figures used in this README
 
 ## Context
 
-Developed in summer 2021 during a research internship with the ITICA group at the CYENS Centre of Excellence, Nicosia, researching conditional GANs for AI-assisted creative work. Supervised by Dr. Kleanthis Neokleous.
+Developed in 2021 during a research internship with the ITICA group at the CYENS Centre of Excellence, Nicosia, researching conditional GANs for AI-assisted creative work. Supervised by Dr. Kleanthis Neokleous.
 
 ## Citation
 
